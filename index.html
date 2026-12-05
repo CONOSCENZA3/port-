@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUNCTION BOX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+    <div class="header-content">
+      <div>
+        <div class="logo">
+          <h1>PH DayWork <span>⚡</span></h1>
+        </div>
+        <div class="tagline">Port Harcourt's day job marketplace — find skilled work, get paid today.</div>
+      </div>
+      <div class="ph-badge">
+        <span>📍</span> Port Harcourt, Rivers State
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="dashboard">
+      <!-- Registration Section (both seeker & poster) -->
+      <div class="register-section">
+        <div class="register-tabs">
+          <button class="reg-tab active" data-tab="seeker">👤 I need a job (Skilled Worker)</button>
+          <button class="reg-tab" data-tab="poster">🏢 I'm offering a job (Employer)</button>
+        </div>
+
+        <!-- SEEKER FORM -->
+        <form class="reg-form active" id="seekerForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Full name</label>
+              <input type="text" placeholder="e.g. Chinedu Okoro" required>
+            </div>
+            <div class="form-group">
+              <label>Phone number (WhatsApp)</label>
+              <input type="tel" placeholder="0803 123 4567" required>
+            </div>
+            <div class="form-group">
+              <label>Primary skill</label>
+              <select required>
+                <option value="">Select your main skill</option>
+                <option>Carpentry</option>
+                <option>Plumbing</option>
+                <option>Electrical</option>
+                <option>Painting</option>
+                <option>Moving / Loading</option>
+                <option>Gardening / Landscaping</option>
+                <option>Cleaning</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Area in Port Harcourt</label>
+              <select required>
+                <option value="">Select your area</option>
+                <option>Diobu</option>
+                <option>GRA Phase 1 & 2</option>
+                <option>Rumuola</option>
+                <option>Rumuokoro</option>
+                <option>Choba</option>
+                <option>Trans Amadi</option>
+                <option>Woji</option>
+                <option>Elelenwo</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Short bio / experience</label>
+              <textarea placeholder="Tell employers about your experience, tools you have, etc."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="submit-btn">Register as skilled worker →</button>
+          <p class="form-note">We'll match you with day jobs in Port Harcourt. Employers will contact you directly.</p>
+        </form>
+
+        <!-- POSTER FORM -->
+        <form class="reg-form" id="posterForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Your name / Business name</label>
+              <input type="text" placeholder="e.g. Ada's Restaurant or John Doe" required>
+            </div>
+            <div class="form-group">
+              <label>Phone number (WhatsApp)</label>
+              <input type="tel" placeholder="0803 123 4567" required>
+            </div>
+            <div class="form-group">
+              <label>Job title</label>
+              <input type="text" placeholder="e.g. Fix leaking pipe in kitchen" required>
+            </div>
+            <div class="form-group">
+              <label>Budget (₦)</label>
+              <input type="number" placeholder="e.g. 25000" min="0" required>
+            </div>
+            <div class="form-group">
+              <label>Skill needed</label>
+              <select required>
+                <option value="">Select skill</option>
+                <option>Carpentry</option>
+                <option>Plumbing</option>
+                <option>Electrical</option>
+                <option>Painting</option>
+                <option>Moving / Loading</option>
+                <option>Gardening / Landscaping</option>
+                <option>Cleaning</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Location in Port Harcourt</label>
+              <select required>
+                <option value="">Select area</option>
+                <option>Diobu</option>
+                <option>GRA Phase 1 & 2</option>
+                <option>Rumuola</option>
+                <option>Rumuokoro</option>
+                <option>Choba</option>
+                <option>Trans Amadi</option>
+                <option>Woji</option>
+                <option>Elelenwo</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Job description</label>
+              <textarea placeholder="Describe the job, tools needed, duration, etc." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="submit-btn">Post a day job →</button>
+          <p class="form-note">Your job will appear on the board instantly (after review). Workers will contact you.</p>
+        </form>
+      </div>
+
+      <!-- Profile & skill filter -->
+      <div class="profile-card">
+        <div class="profile-info">
+          <div class="avatar">👤</div>
+          <div class="skill-selector">
+            <label>Filter jobs by your skill</label>
+            <div class="skill-buttons" id="skillFilterContainer">
+              <button class="skill-btn active" data-skill="all">All skills</button>
+              <button class="skill-btn" data-skill="carpentry">Carpentry</button>
+              <button class="skill-btn" data-skill="plumbing">Plumbing</button>
+              <button class="skill-btn" data-skill="electrical">Electrical</button>
+              <button class="skill-btn" data-skill="painting">Painting</button>
+              <button class="skill-btn" data-skill="moving">Moving</button>
+              <button class="skill-btn" data-skill="gardening">Gardening</button>
+              <button class="skill-btn" data-skill="cleaning">Cleaning</button>
+            </div>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat-item">
+            <h4 id="jobCount">7</h4>
+            <p>day jobs in PH</p>
+          </div>
+          <div class="stat-item">
+            <h4>₦1.2M</h4>
+            <p>paid this week</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jobs list -->
+      <div>
+        <div class="section-title">
+          <h2>🔨 Ready for you today — Port Harcourt</h2>
+          <div class="filter-note" id="activeFilterLabel">Showing all skills</div>
+        </div>
+        <div class="job-grid" id="jobGrid"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>PH DayWork — skilled hands across Port Harcourt, paid the same day. Jobs posted by local businesses & homeowners.</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem;">📍 Diobu · GRA · Rumuola · Trans Amadi · Woji · Elelenwo</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
